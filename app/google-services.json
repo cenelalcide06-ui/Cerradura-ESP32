@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "167222428508",
+    "project_id": "cerradura-437f4",
+    "storage_bucket": "cerradura-437f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167222428508:android:96274abb6292c41371f799",
+        "android_client_info": {
+          "package_name": "com.example.cerradura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj5N-N5D0c5aKBva31WiXuEUmeOpk_nPQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

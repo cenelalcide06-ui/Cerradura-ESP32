@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F2F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CERRADURA ESP32"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#17395C"
+            android:gravity="center"
+            android:layout_marginTop="35dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Control Bluetooth"
+            android:textSize="17sp"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/tvConexion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bluetooth desconectado"
+            android:textSize="18sp"
+            android:textColor="#D84343"
+            android:gravity="center"
+            android:layout_marginTop="45dp"/>
+
+        <Button
+            android:id="@+id/btnConectar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONECTAR ESP32"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvPuerta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ESTADO DESCONOCIDO"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#17395C"
+            android:gravity="center"
+            android:padding="25dp"
+            android:layout_marginTop="35dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Historial de movimientos"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:id="@+id/tvHistorial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sin movimientos registrados"
+            android:textSize="16sp"
+            android:padding="15dp"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+</ScrollView>
